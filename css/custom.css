@@ -3,7 +3,9 @@
 /* STEP 6: Set the base font for body copy */
 :root {
 /* Base font for body copy */
-  --bs-body-font-family: "VT323", monospace;
+  /* --bs-body-font-family: "VT323", monospace; */
+  /* --bs-body-font-family: "Source Code Pro", monospace; */
+  --bs-body-font-family: "Proxima Nova", monospace;
   --bs-body-font-size: 1rem;
   --bs-body-font-weight: 400;
   --bs-body-line-height: 1.6;
@@ -39,7 +41,9 @@
 -------------------------------------------------- */
 h1, h2, h3, h4, h5, h6,
 .h1, .h2, .h3, .h4, .h5, .h6 {
-  font-family: "Sixtyfour", sans-serif;
+  /* font-family: "Sixtyfour", sans-serif; */
+  /* font-family: "Proxima Nova", sans-serif; */
+  font-family: "Source Code Pro", sans-serif;
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
